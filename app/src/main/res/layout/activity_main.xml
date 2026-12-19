@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0B0F17"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="HK-NET  •  WEI PHONE"
+        android:textColor="#38BDF8"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:paddingBottom="18dp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="2"
+        android:rowCount="3">
+
+        <Button android:id="@+id/btnPhone" android:text="PHONE" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="8dp" android:backgroundTint="#1E293B" android:textColor="#F8FAFC" />
+        <Button android:id="@+id/btnTexts" android:text="TEXTS" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="8dp" android:backgroundTint="#1E293B" android:textColor="#F8FAFC" />
+        <Button android:id="@+id/btnCamera" android:text="CAMERA" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="8dp" android:backgroundTint="#1E293B" android:textColor="#F8FAFC" />
+        <Button android:id="@+id/btnMusic" android:text="MUSIC" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="8dp" android:backgroundTint="#1E293B" android:textColor="#F8FAFC" />
+        <Button android:id="@+id/btnGps" android:text="GPS" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="8dp" android:backgroundTint="#1E293B" android:textColor="#F8FAFC" />
+        <Button android:id="@+id/btnGear" android:text="GEAR" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="8dp" android:backgroundTint="#1E293B" android:textColor="#F8FAFC" />
+    </GridLayout>
+</LinearLayout>
